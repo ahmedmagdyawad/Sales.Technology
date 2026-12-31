@@ -65,3 +65,6 @@ copy.addEventListener("click", async () => {
 });
 
 document.getElementById("year").textContent = Math.max(2027, new Date().getFullYear());
+
+// 4) المواعيد التلاتة بتبدأ 3 يناير 2027، والسطر ده بيختفي لوحده بعدها
+document.getElementById("from").hidden = Date.now() >= Date.parse("2027-01-03T00:00:00+02:00");

@@ -3,17 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- العنوان القديم بيحوّل على الجديد -->
+  <script>if (location.hostname.endsWith("github.io") && !"https://salestechnology.pages.dev/".includes("github.io")) location.replace("https://salestechnology.pages.dev/" + location.search + location.hash);</script>
   <title>أحمد عوض | Sales Technology</title>
   <meta name="description" content="الذكاء الاصطناعي ببساطة مع أحمد عوض. أكواد وأدوات تجربها بنفسك، وفيديو جديد كل يوم على يوتيوب وتيك توك وإنستجرام وفيسبوك وإكس وثريدز ولينكد إن.">
   <meta name="theme-color" content="#0a1a40">
-  <link rel="canonical" href="https://ahmedmagdyawad.github.io/Sales.Technology/">
+  <link rel="canonical" href="https://salestechnology.pages.dev/">
 
   <!-- شكل اللينك لما يتبعت على واتساب وفيسبوك -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ahmedmagdyawad.github.io/Sales.Technology/">
+  <meta property="og:url" content="https://salestechnology.pages.dev/">
   <meta property="og:title" content="أحمد عوض | Sales Technology">
   <meta property="og:description" content="الذكاء الاصطناعي ببساطة. أكواد وأدوات تجربها بنفسك، وفيديو جديد كل يوم.">
-  <meta property="og:image" content="https://ahmedmagdyawad.github.io/Sales.Technology/share-2027.jpg">
+  <meta property="og:image" content="https://salestechnology.pages.dev/share-awad.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
@@ -24,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700&family=Lalezar&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2027">
+  <link rel="stylesheet" href="style.css?v=2027c">
 </head>
 <body>
   <svg width="0" height="0" class="sprite" aria-hidden="true">
@@ -51,8 +53,8 @@
 
       <!-- الصورة الحقيقية والأفاتار: اسحب الخط -->
       <div class="swap" id="swap" dir="ltr">
-        <img src="ahmed-real.webp" alt="صورة أحمد عوض الحقيقية" width="960" height="1000" fetchpriority="high">
-        <img class="swap-top" src="ahmed-avatar.webp" alt="أفاتار أحمد عوض الكارتون" width="960" height="1000" fetchpriority="high">
+        <img src="awad-photo.webp" alt="صورة أحمد عوض الحقيقية" width="1200" height="1250" fetchpriority="high">
+        <img class="swap-top" src="awad-avatar.webp" alt="أفاتار أحمد عوض الكارتون" width="1200" height="1250" fetchpriority="high">
         <span class="tag tag-real">أحمد</span>
         <span class="tag tag-av">الأفاتار</span>
         <span class="swap-line" aria-hidden="true"><i><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span>
@@ -98,7 +100,7 @@
       <div class="wrap follow-grid">
         <div>
           <h2>تابعني على اللي بتحبها</h2>
-          <p class="sub">فيديو جديد كل يوم الساعة 8 بالليل.</p>
+          <p class="sub">بوست وفيديوهين جداد كل يوم.</p>
           <ul class="rows">
           <li><a class="row ico-yt" href="https://www.youtube.com/@ahmed.magdy.awad86" target="_blank" rel="noopener">
             <span class="row-ico"><svg aria-hidden="true"><use href="#i-yt"/></svg></span>
@@ -146,7 +148,7 @@
 
     <section class="about" id="about">
       <div class="wrap about-grid">
-        <img src="ahmed-real.webp" alt="أحمد عوض" width="960" height="1000" loading="lazy">
+        <img src="awad-photo.webp" alt="أحمد عوض" width="1200" height="1250" loading="lazy">
         <div>
           <h2>مين أحمد عوض؟</h2>
           <p>مدير مبيعات متخصص في الذكاء الاصطناعي. بستخدمه كل يوم في العروض، والرسايل، وتحليل المكالمات، وصناعة الفيديو.</p>
@@ -161,7 +163,13 @@
     <section class="end">
       <div class="wrap end-grid">
         <div>
-          <h2>ميعادنا كل يوم الساعة 8 بالليل</h2>
+          <h2>3 مواعيد كل يوم</h2>
+          <ol class="times">
+            <li><b>1</b><span>الضهر</span><strong>بوست جديد</strong></li>
+            <li><b>4</b><span>العصر</span><strong>فيديو موشن</strong></li>
+            <li><b>8</b><span>بالليل</span><strong>فيديو القناة</strong></li>
+          </ol>
+          <p class="from" id="from" hidden>ابتداءً من الأحد 3 يناير</p>
           <a class="btn btn-navy" href="https://www.youtube.com/@ahmed.magdy.awad86?sub_confirmation=1" target="_blank" rel="noopener">اشترك على يوتيوب</a>
         </div>
         <img src="av-thumbs-up.webp" alt="أفاتار أحمد عوض بيشاور بالإبهام" width="860" height="860" loading="lazy">
@@ -181,6 +189,6 @@
     </nav>
     <p>Sales Technology مع أحمد عوض © <span id="year">2027</span></p>
   </footer>
-  <script src="script.js?v=2027"></script>
+  <script src="script.js?v=2027c"></script>
 </body>
 </html>

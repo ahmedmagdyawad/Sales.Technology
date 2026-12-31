@@ -137,3 +137,18 @@ footer .icons { justify-content: center; }
   .end-grid img { width: min(320px, 84%); margin-inline: auto; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* المواعيد التلاتة */
+.end h2 { margin-bottom: 18px; }
+.times { list-style: none; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0 44px; margin-bottom: 30px; }
+.times li { display: grid; grid-template-columns: auto auto; justify-content: start; align-items: center; column-gap: 10px; }
+.times b { font: 400 84px/1 var(--head); color: var(--yellow); }
+.times span { color: var(--sky); }
+.times strong { grid-column: 1 / -1; font-size: 18px; }
+.from { margin: -14px 0 24px; color: var(--sky); }
+@media (max-width: 860px) {
+  .times { justify-content: space-between; gap: 0 10px; }
+  .times li { grid-template-columns: auto; }
+  .times b { font-size: 68px; }
+  .times strong { font-size: 16px; }
+}
